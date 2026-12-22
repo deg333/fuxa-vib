@@ -375,7 +375,7 @@ def switch(x, y, w, h, tag, name):
     """FUXA toggle switch bound to a boolean tag: ON = unit allowed to run, SHED = switched off"""
     wid = uid("HXT_")
     P.append(f'<g id="{wid}" type="svg-ext-html_switch" fill="#FFFFFF" font-size="13" font-family="sans-serif" stroke="#000000">'
-             f'<rect id="{uid("svg_")}" x="{x}" y="{y}" width="{w}" height="{h}" fill="#cccccc" stroke-width="0" stroke="null"/>'
+             f'<rect id="{uid("svg_")}" x="{x}" y="{y}" width="{w}" height="{h}" fill="none" fill-opacity="0" stroke-width="0" stroke="none"/>'
              f'<foreignObject id="{uid("H-HXT_")}" x="{x}" y="{y}" width="{w}" height="{h}">'
              f'<DIV id="{uid("T-HXT_")}" style="width: 100%; height: 100%; vector-effect: non-scaling-stroke;"></DIV></foreignObject></g>')
     I[wid] = {"id": wid, "type": "svg-ext-html_switch", "name": name, "label": "HtmlSwitch",
